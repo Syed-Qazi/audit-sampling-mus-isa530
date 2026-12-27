@@ -1,0 +1,85 @@
+transaction_id,transaction_date,amount,account_category,selection_count,certainty_item
+TXN000033,2025-09-30,831.49,Inventory,1,False
+TXN000098,2025-04-01,2739.83,Inventory,1,False
+TXN000126,2025-12-20,1042.11,Accounts Payable,1,False
+TXN000168,2025-02-23,1231.15,Accounts Payable,1,False
+TXN000199,2025-05-28,707.59,Revenue,1,False
+TXN000226,2025-07-05,15409.51,Revenue,1,False
+TXN000267,2025-07-01,668.25,Accounts Payable,1,False
+TXN000279,2025-01-29,61934.6,Inventory,2,True
+TXN000291,2025-12-06,99413.56,Professional Fees,3,True
+TXN000298,2025-07-12,206126.4,Accounts Payable,6,True
+TXN000304,2025-09-28,417.16,Operating Expenses,1,False
+TXN000348,2025-02-14,1095.34,Revenue,1,False
+TXN000390,2025-06-07,3144.55,Accounts Payable,1,False
+TXN000432,2025-08-30,4581.13,Accounts Receivable,1,False
+TXN000452,2025-11-03,4961.13,Operating Expenses,1,False
+TXN000490,2025-12-03,900.26,Accounts Payable,1,False
+TXN000521,2025-06-05,122344.5,Accounts Payable,4,True
+TXN000551,2025-07-03,2217.2,Operating Expenses,1,False
+TXN000590,2025-05-26,2312.72,Property Plant and Equipment,1,False
+TXN000596,2025-12-16,102493.69,Professional Fees,3,True
+TXN000599,2025-10-03,200682.75,Revenue,6,True
+TXN000629,2025-07-21,1810.16,Revenue,1,False
+TXN000674,2025-08-20,293.99,Professional Fees,1,False
+TXN000675,2025-02-07,184331.2,Operating Expenses,5,True
+TXN000699,2025-12-25,766.76,Revenue,1,False
+TXN000735,2025-04-04,692.73,Operating Expenses,1,False
+TXN000771,2025-08-04,1732.5,Operating Expenses,1,False
+TXN000810,2025-12-18,219.19,Professional Fees,1,False
+TXN000859,2025-05-26,3838.21,Revenue,1,False
+TXN000901,2025-03-08,2201.38,Operating Expenses,1,False
+TXN000931,2025-08-23,10003.11,Property Plant and Equipment,1,False
+TXN000985,2025-09-22,2625.9,Revenue,1,False
+TXN001019,2025-11-25,2661.23,Inventory,1,False
+TXN001057,2025-07-31,402.92,Revenue,1,False
+TXN001091,2025-04-05,1616.23,Operating Expenses,1,False
+TXN001138,2025-07-22,1342.76,Operating Expenses,1,False
+TXN001173,2025-05-05,11506.24,Revenue,1,False
+TXN001205,2025-06-05,1202.87,Operating Expenses,1,False
+TXN001250,2025-02-02,2014.92,Inventory,1,False
+TXN001280,2025-11-09,434.4,Operating Expenses,1,False
+TXN001327,2025-08-15,360.77,Inventory,1,False
+TXN001375,2025-02-20,1552.0,Accounts Payable,1,False
+TXN001415,2025-09-15,2456.31,Operating Expenses,1,False
+TXN001447,2025-01-11,6849.79,Operating Expenses,1,False
+TXN001478,2025-05-10,498.99,Professional Fees,1,False
+TXN001522,2025-03-11,1073.69,Accounts Payable,1,False
+TXN001555,2025-03-29,158.57,Accounts Receivable,1,False
+TXN001591,2025-06-22,1236.15,Accounts Receivable,1,False
+TXN001636,2025-01-04,125.16,Inventory,1,False
+TXN001690,2025-07-18,1660.18,Inventory,1,False
+TXN001740,2025-02-04,945.44,Inventory,1,False
+TXN001785,2025-10-15,599.44,Operating Expenses,1,False
+TXN001816,2025-11-10,1068.34,Professional Fees,1,False
+TXN001852,2025-12-01,3218.38,Professional Fees,1,False
+TXN001897,2025-01-04,1694.82,Accounts Receivable,1,False
+TXN001952,2025-11-20,655.86,Operating Expenses,1,False
+TXN001957,2025-11-21,136374.21,Revenue,4,True
+TXN001993,2025-03-13,326.52,Property Plant and Equipment,1,False
+TXN002032,2025-04-02,963.09,Professional Fees,1,False
+TXN002073,2025-11-27,1902.51,Operating Expenses,1,False
+TXN002089,2025-11-18,95068.41,Operating Expenses,3,True
+TXN002103,2025-04-16,224133.75,Property Plant and Equipment,7,True
+TXN002126,2025-07-11,4667.32,Operating Expenses,1,False
+TXN002163,2025-06-05,1080.05,Inventory,1,False
+TXN002214,2025-06-23,301.33,Operating Expenses,1,False
+TXN002248,2025-07-14,1621.28,Inventory,1,False
+TXN002293,2025-09-18,2679.72,Professional Fees,1,False
+TXN002319,2025-01-22,55533.05,Professional Fees,2,True
+TXN002352,2025-11-11,612.89,Inventory,1,False
+TXN002391,2025-10-14,1344.74,Operating Expenses,1,False
+TXN002429,2025-11-17,928.01,Revenue,1,False
+TXN002469,2025-02-21,772.02,Accounts Receivable,1,False
+TXN002520,2025-08-30,1112.49,Inventory,1,False
+TXN002574,2025-04-04,273.21,Operating Expenses,1,False
+TXN002624,2025-02-21,1366.89,Property Plant and Equipment,1,False
+TXN002676,2025-03-28,3991.04,Accounts Receivable,1,False
+TXN002706,2025-02-23,4648.71,Property Plant and Equipment,1,False
+TXN002733,2025-12-25,217954.19,Revenue,7,True
+TXN002767,2025-12-04,1202.07,Accounts Receivable,1,False
+TXN002796,2025-10-02,1139.88,Revenue,1,False
+TXN002853,2025-09-29,763.7,Operating Expenses,1,False
+TXN002902,2025-09-19,946.41,Operating Expenses,1,False
+TXN002932,2025-04-15,82.03,Professional Fees,1,False
+TXN002979,2025-12-23,864.06,Inventory,1,False
